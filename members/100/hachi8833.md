@@ -9,3 +9,4 @@
 -[Railsチュートリアル](https://railstutorial.jp)
 - [Railsガイド](https://railsguides.jp)
 - [三浦半島rb](https://miurahantorb.connpass.com/)
+- [RubyKaja 2026 特別賞](https://kaja.rubyist.net/2026/kaja/)
